@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the versioned archival release of this software."
+title: "QHT-Smooth: Lean formalization of the analytical estimates"
+type: software
+authors:
+  - family-names: Venkataramani
+    given-names: Shankar C.
+    affiliation: University of Arizona
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/shankar-cv/QHT-Smooth-Lean"

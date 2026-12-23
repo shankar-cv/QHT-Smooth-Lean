@@ -1,0 +1,50 @@
+QHT-Smooth standalone release candidate audit
+Date: 2026-12-23 (Arizona local time)
+Lean: 4.36.0
+Mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Source proofs extracted byte-for-byte from reviewed development commit d3d7731279144f9b44372cb6303a0c14a847edad.
+Separate source build with copied pinned dependency cache, no copied QHT build outputs.
+Invocation: bash Scripts/check.sh
+Build completed successfully (18296 jobs).
+'QHTSmooth.chord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.weak_linear_of_weak_sine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.test_bound_of_integral_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.exponent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.remainder_bounds_of_incr_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.oneSidedLaw_reflSupp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.productSelection_of_incr_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.productSelection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.abs_deriv_truncExp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.integral_truncExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.testIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.quantile_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.cumul_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.map_quantile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.weakMixedIneq_of_oneSidedLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.quantile_mem_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.map_qext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.square_estimate_of_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.constants_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.one_sided_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.square_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.mul_le_integral_add_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.endpoint_averaging' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.real_inter_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.endpoint_iteration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.disk_estimate_of_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.disk_estimate_of_squares_ea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.VCSquare.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.productSelectionVC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.vc_exp_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.vc_exp_of_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.vc_subdisks_of_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.vc_quadratic_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.vc_quadratic_of_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.one_sided_estimate_ea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.constants_ea_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.square_estimate_ea' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.thin_rectangle_mixed_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 40 named declarations; standard axioms only, no sorryAx.
+Legacy import-system warnings in Defs and Quantile are nonblocking; Palomar module migration is separate.
