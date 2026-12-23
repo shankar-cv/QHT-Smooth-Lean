@@ -1,12 +1,13 @@
 # Statement-to-declaration map
 
-This local release candidate includes the analytical statements reviewed by
+Version 1.0.0 includes the analytical statements reviewed by
 the author through December 23, 2026. The scalar C¹ rectangle identity and
 finite-sum pullback Stokes statement were explicitly approved at development
 commit `7f89cc11e27f016eb0513efc2a4ad272924e90cd`; that approval is recorded at
-`dd5622b5c4e786f0d96b12cbdff757bf5d9cd2d3`. The update remains local and has
-not been pushed, tagged or deposited in Zenodo. All declaration names are
-in namespace QHTSmooth, under QHTSmooth/SquareEstimate/.
+`dd5622b5c4e786f0d96b12cbdff757bf5d9cd2d3`. The approved Stokes source
+snapshot `e85fa97ac69dd2857c69459bd2afd52a52ea9a8d` was pushed to GitHub
+and verified on December 23, 2026. All declaration names are in namespace
+QHTSmooth, under QHTSmooth/SquareEstimate/.
 
 | Manuscript label | File | Declaration(s) / exact scope |
 |---|---|---|
@@ -104,9 +105,11 @@ geometric applications. DiskSquares and VCSquare remain explicit inputs.
 - The dependency revisions are unchanged. The standalone manifest retains
   its package name QHTSmoothLean.
 
-The manuscript digest identifies the reviewed source, not a final
-publication file with a Zenodo citation. The candidate's source checksums
-and standalone local verification are in SHA256SUMS and AUDIT-RECEIPT.txt.
-Historical public CI for the initial 70e20c1 snapshot does not certify this
-local update. The final publication pin, DOI and preprint link remain
-pending separate author instructions.
+The manuscript digest identifies the reviewed source. Source checksums and
+standalone and GitHub Actions verification are recorded in SHA256SUMS and
+AUDIT-RECEIPT.txt. [GitHub Actions run 51385448033](https://github.com/shankar-cv/QHT-Smooth-Lean/actions/runs/51385448033)
+verified the approved source snapshot `e85fa97ac69dd2857c69459bd2afd52a52ea9a8d`:
+the full build and all 50 named axiom audits passed with standard axioms
+and no sorryAx. Subsequent documentation corrections preserve that Lean
+source snapshot. Use the version-specific software DOI and the corresponding
+paper reference for archival citation.

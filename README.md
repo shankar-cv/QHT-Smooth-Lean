@@ -22,10 +22,9 @@ bash Scripts/check.sh
 
 The pinned toolchain is Lean 4.36.0; lake-manifest.json pins Mathlib and its
 transitive dependencies. The audit builds the library, evaluates every named
-declaration in Audit.lean (50 named declarations in this candidate) and fails
-on missing results or nonstandard axioms
-(including sorryAx). The theorem statements can be inspected directly in the
-Lean files listed in COVERAGE.md.
+declaration in Audit.lean (50 named declarations) and fails on missing
+results or nonstandard axioms (including sorryAx). The theorem statements can
+be inspected directly in the Lean files listed in COVERAGE.md.
 
 ## Which proof?
 
@@ -53,8 +52,10 @@ faithfulness review are distinct steps. The author is responsible for
 the statements and the manuscript.
 
 The code is distributed under Apache-2.0 (see LICENSE and NOTICE).
-This local candidate is intended for version 1.0.0. The Stokes update has
-not been pushed, tagged or deposited in Zenodo; publication remains an
-author decision. The version-specific Zenodo DOI and preprint identifier
-will be recorded once available. See AUDIT-RECEIPT.txt for the standalone
-local build and strict axiom audit.
+This software accompanies the manuscript as version 1.0.0. For citation,
+use the version-specific archival DOI associated with the software release
+and the corresponding paper reference. See [CITATION.cff](CITATION.cff) for
+software metadata and [AUDIT-RECEIPT.txt](AUDIT-RECEIPT.txt) for verification
+and provenance of the approved Lean source. The approved Stokes source
+snapshot `e85fa97ac69d` passed the full standalone build and all 50 named
+axiom audits on [GitHub Actions](https://github.com/shankar-cv/QHT-Smooth-Lean/actions/runs/51385448033).

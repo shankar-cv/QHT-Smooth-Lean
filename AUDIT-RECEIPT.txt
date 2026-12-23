@@ -1,4 +1,4 @@
-QHT-Smooth standalone LOCAL release-candidate audit
+QHT-Smooth standalone audit and GitHub Actions verification
 Date: 2026-12-23
 Lean: 4.36.0
 Mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
@@ -66,6 +66,14 @@ Provenance: 31/31 Lean files match; toolchain/dependency revisions unchanged.
 Hazzidakis caveat retained: dσ/τ is smooth on τ > 0; use scalar local
 Stokes or smooth localization near the compact chart image. Geometric
 constructions and immersion-to-square inputs remain outside the Lean claim.
-This verifies the local candidate only. Historical CI for 70e20c1 does not
-certify this update. No push, tag, GitHub release or Zenodo action was performed.
-Legacy import-system warnings are nonblocking; module migration remains separate.
+GitHub Actions verification of the approved Lean source snapshot:
+Commit: e85fa97ac69dd2857c69459bd2afd52a52ea9a8d
+Run: https://github.com/shankar-cv/QHT-Smooth-Lean/actions/runs/51385448033
+Event: push to main
+Completed: 2026-12-23T16:47:38Z (success)
+Build completed successfully (18310 jobs).
+PASS: 50 named declarations; standard axioms only, no sorryAx.
+All 31 Lean source files are preserved byte-for-byte in the documentation
+corrections. This receipt identifies the commit actually checked by the run
+above. Legacy import-system and checkout-action deprecation warnings were
+nonblocking.
