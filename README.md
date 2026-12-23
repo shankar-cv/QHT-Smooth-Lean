@@ -5,9 +5,10 @@ Companion software to Shankar C. Venkataramani,
 
 The Lean 4 formalization checks the analytical estimates on characteristic
 rectangles and the deductions of the disk estimates from explicitly stated
-square-data hypotheses. It also checks the low-regularity mixed-derivative
-deduction in Appendix A.2. The paper proves the geometric inputs; these are
-not asserted as axioms and are not formalized here.
+square-data hypotheses. It also checks C¹ pullback Stokes on closed coordinate
+rectangles and the low-regularity mixed-derivative deduction in Appendix A.2.
+The paper proves the geometric inputs; these are not asserted as axioms and
+are not formalized here.
 
 ## Reproduce
 
@@ -21,7 +22,8 @@ bash Scripts/check.sh
 
 The pinned toolchain is Lean 4.36.0; lake-manifest.json pins Mathlib and its
 transitive dependencies. The audit builds the library, evaluates every named
-declaration in Audit.lean and fails on missing results or nonstandard axioms
+declaration in Audit.lean (50 named declarations in this candidate) and fails
+on missing results or nonstandard axioms
 (including sorryAx). The theorem statements can be inspected directly in the
 Lean files listed in COVERAGE.md.
 
@@ -30,6 +32,12 @@ Lean files listed in COVERAGE.md.
 The current manuscript uses endpoint averaging: see OneSidedEA.lean,
 Endpoint.lean, Iteration.lean, Product.lean, Disk.lean, VCExp.lean,
 VCQuadratic.lean and ThinRectangle.lean under QHTSmooth/SquareEstimate.
+StokesC1Local.lean proves the scalar C¹ rectangle identity, and
+StokesPullback.lean gives the finite-sum smooth-one-form corollary. The
+functions and pullback map need C¹ regularity only on an open neighborhood
+of the whole closed rectangle. Boundary orientation is counterclockwise.
+For Hazzidakis, the model form dσ/τ is smooth on τ > 0; apply the scalar
+local theorem there or smoothly localize near the compact chart image.
 The earlier compression/test-function route remains in the source tree for
 reproducibility and comparison; its older constants and auxiliary statements
 are not the current manuscript certificate.
@@ -38,13 +46,15 @@ are not the current manuscript certificate.
 
 See [COVERAGE.md](COVERAGE.md) for exact statement correspondence, constants
 and limits of the formalization. The source statements on the current path
-were reviewed for faithfulness by the paper's author. AI tools assisted the
+were reviewed for faithfulness by the paper's author, including both Stokes
+statements at development commit 7f89cc1 on December 23, 2026. AI tools assisted the
 development and checking of Lean code; kernel acceptance and author
 faithfulness review are distinct steps. The author is responsible for
 the statements and the manuscript.
 
 The code is distributed under Apache-2.0 (see LICENSE and NOTICE).
-Version 1.0.0 is the source snapshot accompanying the manuscript. The version-specific
-Zenodo DOI will be included in the release record; the preprint identifier will be
-recorded once available. See AUDIT-RECEIPT.txt for the local independent build and
-strict axiom audit.
+This local candidate is intended for version 1.0.0. The Stokes update has
+not been pushed, tagged or deposited in Zenodo; publication remains an
+author decision. The version-specific Zenodo DOI and preprint identifier
+will be recorded once available. See AUDIT-RECEIPT.txt for the standalone
+local build and strict axiom audit.

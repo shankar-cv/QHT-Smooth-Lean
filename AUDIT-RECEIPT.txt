@@ -1,11 +1,16 @@
-QHT-Smooth standalone release candidate audit
-Date: 2026-12-23 (Arizona local time)
+QHT-Smooth standalone LOCAL release-candidate audit
+Date: 2026-12-23
 Lean: 4.36.0
 Mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
-Source proofs extracted byte-for-byte from reviewed development commit d3d7731279144f9b44372cb6303a0c14a847edad.
-Separate source build with copied pinned dependency cache, no copied QHT build outputs.
+Approved Stokes proof pin: 7f89cc11e27f016eb0513efc2a4ad272924e90cd
+Author approval record: dd5622b5c4e786f0d96b12cbdff757bf5d9cd2d3
+All 31 Lean files match the approval-record snapshot byte-for-byte;
+statements and proofs are unchanged from the approved proof pin.
+Standalone local checkout with its pinned dependency cache; existing baseline
+build outputs were retained. No QHT build outputs were copied from development.
+New Stokes sources were compiled and the full standalone library built here.
 Invocation: bash Scripts/check.sh
-Build completed successfully (18296 jobs).
+Build completed successfully (18310 jobs).
 'QHTSmooth.chord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QHTSmooth.weak_linear_of_weak_sine' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QHTSmooth.test_bound_of_integral_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -46,5 +51,21 @@ Build completed successfully (18296 jobs).
 'QHTSmooth.constants_ea_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QHTSmooth.square_estimate_ea' depends on axioms: [propext, Classical.choice, Quot.sound]
 'QHTSmooth.thin_rectangle_mixed_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
-PASS: 40 named declarations; standard axioms only, no sorryAx.
-Legacy import-system warnings in Defs and Quantile are nonblocking; Palomar module migration is separate.
+'QHTSmooth.exists_contDiff_compact_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.exists_smooth_approx_value_fderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.rectangle_stokes_of_contDiffOn_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.tendsto_interval_integral_of_uniformly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.tendstoUniformlyOn_mul_fixed_of_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.tendsto_rectangle_integral_of_uniformly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.tendsto_iterated_integral_of_uniformly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.rectangle_stokes_of_contDiff_one_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.rectangle_stokes_of_contDiffOn_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QHTSmooth.rectangle_pullback_stokes' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 50 named declarations; standard axioms only, no sorryAx.
+Provenance: 31/31 Lean files match; toolchain/dependency revisions unchanged.
+Hazzidakis caveat retained: dσ/τ is smooth on τ > 0; use scalar local
+Stokes or smooth localization near the compact chart image. Geometric
+constructions and immersion-to-square inputs remain outside the Lean claim.
+This verifies the local candidate only. Historical CI for 70e20c1 does not
+certify this update. No push, tag, GitHub release or Zenodo action was performed.
+Legacy import-system warnings are nonblocking; module migration remains separate.

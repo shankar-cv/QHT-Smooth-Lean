@@ -9,6 +9,7 @@ import QHTSmooth.SquareEstimate.VCExp
 import QHTSmooth.SquareEstimate.VCQuadratic
 import QHTSmooth.SquareEstimate.OneSidedEA
 import QHTSmooth.SquareEstimate.ThinRectangle
+import QHTSmooth.SquareEstimate.StokesPullback
 
 #print axioms QHTSmooth.chord_bound
 #print axioms QHTSmooth.weak_linear_of_weak_sine
@@ -50,3 +51,13 @@ import QHTSmooth.SquareEstimate.ThinRectangle
 #print axioms QHTSmooth.constants_ea_ok
 #print axioms QHTSmooth.square_estimate_ea
 #print axioms QHTSmooth.thin_rectangle_mixed_derivatives
+#print axioms QHTSmooth.exists_contDiff_compact_extension
+#print axioms QHTSmooth.exists_smooth_approx_value_fderiv
+#print axioms QHTSmooth.rectangle_stokes_of_contDiffOn_two
+#print axioms QHTSmooth.tendsto_interval_integral_of_uniformly
+#print axioms QHTSmooth.tendstoUniformlyOn_mul_fixed_of_compact
+#print axioms QHTSmooth.tendsto_rectangle_integral_of_uniformly
+#print axioms QHTSmooth.tendsto_iterated_integral_of_uniformly
+#print axioms QHTSmooth.rectangle_stokes_of_contDiff_one_compact
+#print axioms QHTSmooth.rectangle_stokes_of_contDiffOn_one
+#print axioms QHTSmooth.rectangle_pullback_stokes

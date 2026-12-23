@@ -8,3 +8,4 @@ import QHTSmooth.SquareEstimate.VCExp
 import QHTSmooth.SquareEstimate.VCQuadratic
 import QHTSmooth.SquareEstimate.OneSidedEA
 import QHTSmooth.SquareEstimate.ThinRectangle
+import QHTSmooth.SquareEstimate.StokesPullback
