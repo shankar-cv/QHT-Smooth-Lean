@@ -15,7 +15,8 @@ and author faithfulness-review history for `QHT-Smooth-Lean` (moved out of `READ
 
 All Lean source files (31 `.lean` files), `lakefile.lean`, `lake-manifest.json`,
 `lean-toolchain`, `AUDIT-RECEIPT.txt`, and `SHA256SUMS` remain byte-for-byte identical to the
-`v1.0.0` release. Documentation updates after `v1.0.0` do not modify any Lean code.
+`v1.0.0` release. Documentation updates after `v1.0.0` (including tag `v1.0.1`) do not modify
+any Lean code.
 
 ## Verified Toolchain and Dependencies
 
@@ -48,6 +49,11 @@ and [SHA256SUMS](SHA256SUMS).
 - **Author faithfulness review (square, disk, variable-curvature, and thin-rectangle estimates):**
   earlier review record `d3d7731279144f9b44372cbdff757bf5d9cd2d3` (covering the active
   endpoint-averaging, disk, variable-curvature, and Appendix A.2 statements).
+- **Author faithfulness review (retained compression route, `L-6`–`L-11`):**
+  `oneSidedLaw_reflSupp`, `compression`, `chord_bound`, `weak_linear_of_weak_sine`, `rescale`,
+  `testIntegral`, `test_endgame`, `test_bound_of_integral_ineq`, `constants_ok`, and
+  `exponent_bound` reviewed and approved on December 25, 2026 against development commit `de987a8`
+  (recorded at `aaeb06b`), completing human review of all QHT-Smooth ledger rows (`L-1`–`L-20`).
 - **Manuscript source pins (read-only development repo):**
   - `QHT-Smooth` HEAD: `bff427f7f3d2fffe37e45624ba53a37809b79167`
   - Live manuscript blob reviewed for Stokes: `a1492dabdc22d24715007d289a0607ddcfac203b`

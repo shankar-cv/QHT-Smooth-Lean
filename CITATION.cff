@@ -1,11 +1,33 @@
 cff-version: 1.2.0
-message: "Please cite the versioned archival release of this software."
+message: "Please cite both the companion paper and the versioned archival release of this software."
 title: "QHT-Smooth: Lean formalization of the analytical estimates"
 type: software
 authors:
   - family-names: Venkataramani
     given-names: Shankar C.
     affiliation: University of Arizona
-version: 1.0.0
+version: 1.0.1
+date-released: 2026-12-25
+doi: "10.5281/zenodo.25576185"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25576186"
+    description: "Archival Zenodo DOI for v1.0.0 (identical Lean source snapshot)"
+  - type: doi
+    value: "10.5281/zenodo.25576185"
+    description: "Zenodo concept DOI for all versions of this software"
 license: Apache-2.0
 repository-code: "https://github.com/shankar-cv/QHT-Smooth-Lean"
+references:
+  - type: article
+    title: "Exponential growth of peak curvature for C^2 isometric immersions of hyperbolic disks"
+    authors:
+      - family-names: Venkataramani
+        given-names: Shankar C.
+        affiliation: University of Arizona
+    year: 2026
+    url: "https://arxiv.org/abs/2612.40212"
+    identifiers:
+      - type: other
+        value: "arXiv:2612.40212"
+        description: "arXiv preprint"
