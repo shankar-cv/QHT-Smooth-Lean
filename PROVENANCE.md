@@ -47,7 +47,7 @@ and [SHA256SUMS](SHA256SUMS).
   `7f89cc11e27f016eb0513efc2a4ad272924e90cd` (recorded at
   `dd5622b5c4e786f0d96b12cbdff757bf5d9cd2d3`).
 - **Author faithfulness review (square, disk, variable-curvature, and thin-rectangle estimates):**
-  earlier review record `d3d7731279144f9b44372cbdff757bf5d9cd2d3` (covering the active
+  earlier review record `d3d7731279144f9b44372cb6303a0c14a847edad` (covering the active
   endpoint-averaging, disk, variable-curvature, and Appendix A.2 statements).
 - **Author faithfulness review (retained compression route, `L-6`–`L-11`):**
   `oneSidedLaw_reflSupp`, `compression`, `chord_bound`, `weak_linear_of_weak_sine`, `rescale`,
