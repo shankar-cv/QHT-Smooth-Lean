@@ -14,9 +14,9 @@ and author faithfulness-review history for `QHT-Smooth-Lean` (moved out of `READ
 - **License:** Apache-2.0 (see [LICENSE](LICENSE) and [NOTICE](NOTICE))
 
 All Lean source files (31 `.lean` files), `lakefile.lean`, `lake-manifest.json`,
-`lean-toolchain`, `AUDIT-RECEIPT.txt`, and `SHA256SUMS` remain byte-for-byte identical to the
-`v1.0.0` release. Documentation updates after `v1.0.0` (including tag `v1.0.1`) do not modify
-any Lean code.
+`lean-toolchain`, and `AUDIT-RECEIPT.txt` remain byte-for-byte identical to the `v1.0.0` release.
+Documentation updates after `v1.0.0` (including tag `v1.0.1`) do not modify any Lean code.
+`SHA256SUMS` was regenerated for `v1.0.1` to cover the updated documentation and this file.
 
 ## Verified Toolchain and Dependencies
 
